@@ -7,6 +7,9 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - "assets/stats-purple.svg"
+      - "assets/streak-purple.svg"
 
 permissions:
   contents: write
@@ -57,5 +60,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/stats-purple.svg assets/streak-purple.svg
-          git diff --cached --quiet || git commit -m "chore: update live purple profile stats"
+          git diff --cached --quiet || git commit -m "chore: update live purple profile stats [skip ci]"
           git push

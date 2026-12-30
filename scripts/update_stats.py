@@ -50,7 +50,7 @@ def main() -> None:
     q = f"""
     query {{
       user(login: "{USER}") {{
-        repositories(privacy: PUBLIC, isFork: false) {{
+        repositories(first: 100, privacy: PUBLIC, isFork: false) {{
           totalCount
           nodes {{ stargazerCount }}
         }}
@@ -68,7 +68,10 @@ def main() -> None:
       }}
     }}
     """
-    data = graphql(q).get("data", {}).get("user")
+    res = graphql(q)
+    if "errors" in res:
+        raise RuntimeError(f"GitHub GraphQL error: {res['errors']}")
+    data = res.get("data", {}).get("user")
     if not data:
         raise RuntimeError("Unexpected GitHub GraphQL response")
 
