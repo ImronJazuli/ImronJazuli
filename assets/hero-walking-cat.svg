@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 828 240" width="100%" role="img" aria-label="Walking Purple Pixel Cat Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090611"/>
+      <stop offset="50%" stop-color="#1A0F2E"/>
+      <stop offset="100%" stop-color="#090611"/>
+    </linearGradient>
+    <radialGradient id="auraGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#7E22CE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7E22CE" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Reusable 9px Pixel Cat Body + Head + Collar (facing right, 180x144 space) -->
+    <g id="cat-body-pixels">
+      <!-- Ears -->
+      <rect x="117" y="0" width="18" height="9" fill="#3B0764"/>
+      <rect x="153" y="0" width="18" height="9" fill="#3B0764"/>
+      <rect x="108" y="9" width="9" height="9" fill="#3B0764"/>
+      <rect x="117" y="9" width="9" height="9" fill="#9333EA"/>
+      <rect x="126" y="9" width="9" height="9" fill="#6B21A8"/>
+      <rect x="135" y="9" width="18" height="9" fill="#3B0764"/>
+      <rect x="153" y="9" width="9" height="9" fill="#6B21A8"/>
+      <rect x="162" y="9" width="9" height="9" fill="#9333EA"/>
+      <rect x="171" y="9" width="9" height="9" fill="#3B0764"/>
+
+      <!-- Head + Ear Interiors -->
+      <rect x="108" y="18" width="9" height="9" fill="#3B0764"/>
+      <rect x="117" y="18" width="9" height="9" fill="#9333EA"/>
+      <rect x="126" y="18" width="9" height="9" fill="#C084FC"/>
+      <rect x="135" y="18" width="27" height="9" fill="#9333EA"/>
+      <rect x="162" y="18" width="9" height="9" fill="#C084FC"/>
+      <rect x="171" y="18" width="9" height="9" fill="#3B0764"/>
+
+      <rect x="108" y="27" width="9" height="9" fill="#3B0764"/>
+      <rect x="117" y="27" width="54" height="9" fill="#9333EA"/>
+      <rect x="171" y="27" width="9" height="9" fill="#3B0764"/>
+
+      <!-- Eyes Row 1 -->
+      <rect x="99" y="36" width="9" height="9" fill="#3B0764"/>
+      <rect x="108" y="36" width="45" height="9" fill="#9333EA"/>
+      <rect x="153" y="36" width="18" height="9" fill="#F3E8FF"/>
+      <rect x="171" y="36" width="9" height="9" fill="#3B0764"/>
+
+      <!-- Back Spine + Eyes Row 2 -->
+      <rect x="45" y="45" width="54" height="9" fill="#3B0764"/>
+      <rect x="99" y="45" width="54" height="9" fill="#9333EA"/>
+      <rect x="153" y="45" width="9" height="9" fill="#F3E8FF"/>
+      <rect x="162" y="45" width="9" height="9" fill="#6B21A8"/>
+      <rect x="171" y="45" width="9" height="9" fill="#3B0764"/>
+
+      <!-- Body + Nose -->
+      <rect x="18" y="54" width="9" height="9" fill="#3B0764"/>
+      <rect x="27" y="54" width="135" height="9" fill="#9333EA"/>
+      <rect x="162" y="54" width="9" height="9" fill="#E879F9"/>
+      <rect x="171" y="54" width="9" height="9" fill="#3B0764"/>
+
+      <!-- Collar Gem -->
+      <rect x="18" y="63" width="9" height="9" fill="#3B0764"/>
+      <rect x="27" y="63" width="9" height="9" fill="#6B21A8"/>
+      <rect x="36" y="63" width="81" height="9" fill="#9333EA"/>
+      <rect x="117" y="63" width="18" height="9" fill="#E879F9"/>
+      <rect x="135" y="63" width="27" height="9" fill="#9333EA"/>
+      <rect x="162" y="63" width="9" height="9" fill="#3B0764"/>
+
+      <!-- Belly Highlight -->
+      <rect x="18" y="72" width="9" height="9" fill="#3B0764"/>
+      <rect x="27" y="72" width="9" height="9" fill="#6B21A8"/>
+      <rect x="36" y="72" width="18" height="9" fill="#9333EA"/>
+      <rect x="54" y="72" width="27" height="9" fill="#C084FC"/>
+      <rect x="81" y="72" width="63" height="9" fill="#9333EA"/>
+      <rect x="144" y="72" width="9" height="9" fill="#6B21A8"/>
+      <rect x="153" y="72" width="9" height="9" fill="#3B0764"/>
+
+      <!-- Lower Torso -->
+      <rect x="27" y="81" width="9" height="9" fill="#3B0764"/>
+      <rect x="36" y="81" width="9" height="9" fill="#6B21A8"/>
+      <rect x="45" y="81" width="90" height="9" fill="#9333EA"/>
+      <rect x="135" y="81" width="9" height="9" fill="#6B21A8"/>
+      <rect x="144" y="81" width="9" height="9" fill="#3B0764"/>
+
+      <rect x="27" y="90" width="18" height="9" fill="#3B0764"/>
+      <rect x="45" y="90" width="18" height="9" fill="#6B21A8"/>
+      <rect x="63" y="90" width="54" height="9" fill="#9333EA"/>
+      <rect x="117" y="90" width="18" height="9" fill="#6B21A8"/>
+      <rect x="135" y="90" width="18" height="9" fill="#3B0764"/>
+
+      <!-- Blink Eyelid -->
+      <g class="eyelid">
+        <rect x="153" y="36" width="18" height="14" fill="#9333EA"/>
+        <rect x="153" y="46" width="18" height="4" fill="#3B0764"/>
+      </g>
+    </g>
+
+    <!-- Tail Group -->
+    <g id="cat-tail-pixels">
+      <rect x="9" y="0" width="18" height="9" fill="#3B0764"/>
+      <rect x="0" y="9" width="9" height="9" fill="#3B0764"/>
+      <rect x="9" y="9" width="9" height="9" fill="#C084FC"/>
+      <rect x="18" y="9" width="9" height="9" fill="#9333EA"/>
+      <rect x="27" y="9" width="9" height="9" fill="#3B0764"/>
+      <rect x="0" y="18" width="9" height="9" fill="#3B0764"/>
+      <rect x="9" y="18" width="18" height="9" fill="#9333EA"/>
+      <rect x="27" y="18" width="9" height="9" fill="#3B0764"/>
+      <rect x="9" y="27" width="9" height="9" fill="#3B0764"/>
+      <rect x="18" y="27" width="9" height="9" fill="#9333EA"/>
+      <rect x="27" y="27" width="9" height="9" fill="#3B0764"/>
+      <rect x="9" y="36" width="9" height="9" fill="#3B0764"/>
+      <rect x="18" y="36" width="18" height="9" fill="#9333EA"/>
+      <rect x="36" y="36" width="9" height="9" fill="#3B0764"/>
+      <rect x="18" y="45" width="9" height="9" fill="#3B0764"/>
+      <rect x="27" y="45" width="18" height="9" fill="#9333EA"/>
+    </g>
+
+    <!-- Walking Legs -->
+    <g id="leg-far">
+      <rect x="0" y="0" width="9" height="27" fill="#3B0764"/>
+      <rect x="9" y="0" width="9" height="27" fill="#6B21A8"/>
+      <rect x="18" y="0" width="9" height="27" fill="#3B0764"/>
+      <rect x="9" y="27" width="18" height="9" fill="#3B0764"/>
+    </g>
+    <g id="leg-near">
+      <rect x="0" y="0" width="9" height="27" fill="#3B0764"/>
+      <rect x="9" y="0" width="9" height="18" fill="#9333EA"/>
+      <rect x="9" y="18" width="9" height="9" fill="#C084FC"/>
+      <rect x="18" y="0" width="9" height="27" fill="#3B0764"/>
+      <rect x="9" y="27" width="18" height="9" fill="#3B0764"/>
+    </g>
+
+    <!-- Complete Animated Sprite (Facing Right) -->
+    <g id="cat-sprite">
+      <g class="walk-bob">
+        <use href="#leg-far" class="leg-a" x="27" y="90"/>
+        <use href="#leg-far" class="leg-b" x="108" y="90"/>
+        <use href="#cat-tail-pixels" class="tail-wag" x="0" y="0"/>
+        <use href="#cat-body-pixels" x="0" y="0"/>
+        <use href="#leg-near" class="leg-b" x="45" y="90"/>
+        <use href="#leg-near" class="leg-a" x="126" y="90"/>
+      </g>
+    </g>
+
+    <!-- Purple Pixel Paw Print -->
+    <g id="paw-print">
+      <rect x="3" y="4" width="8" height="5" rx="1" fill="#A855F7"/>
+      <rect x="1" y="0" width="3" height="3" fill="#E9D5FF"/>
+      <rect x="6" y="0" width="3" height="3" fill="#E9D5FF"/>
+      <rect x="10" y="1" width="3" height="3" fill="#E9D5FF"/>
+    </g>
+  </defs>
+
+  <style>
+    .walker { animation: patrol 7.2s ease-in-out infinite; }
+    .aura { animation: auraPatrol 7.2s ease-in-out infinite, auraPulse 3.6s ease-in-out infinite; }
+    .shadow { animation: shadowPatrol 7.2s ease-in-out infinite; }
+    .cat-right { animation: showRight 7.2s steps(1, end) infinite; }
+    .cat-left { animation: showLeft 7.2s steps(1, end) infinite; }
+    .walk-bob { animation: bob 0.6s ease-in-out infinite; }
+    .tail-wag { transform-box: fill-box; transform-origin: 90% 90%; animation: wag 1.8s ease-in-out infinite; }
+    .leg-a { animation: strideA 0.6s ease-in-out infinite; }
+    .leg-b { animation: strideB 0.6s ease-in-out infinite; }
+    .eyelid { animation: blink 3.6s linear infinite; }
+    .star-a { animation: twinkle 3.6s ease-in-out infinite; }
+    .star-b { animation: twinkle 3.6s ease-in-out infinite reverse; }
+
+    .p0 { animation: paw0 7.2s linear infinite; }
+    .p1 { animation: paw1 7.2s linear infinite; }
+    .p2 { animation: paw2 7.2s linear infinite; }
+    .p3 { animation: paw3 7.2s linear infinite; }
+    .p4 { animation: paw4 7.2s linear infinite; }
+    .p5 { animation: paw5 7.2s linear infinite; }
+
+    @keyframes patrol {
+      0%, 100% { transform: translate(36px, 64px); }
+      46%, 50% { transform: translate(596px, 64px); }
+      96% { transform: translate(36px, 64px); }
+    }
+    @keyframes auraPatrol {
+      0%, 100% { transform: translate(126px, 126px); }
+      46%, 50% { transform: translate(686px, 126px); }
+      96% { transform: translate(126px, 126px); }
+    }
+    @keyframes auraPulse {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+    @keyframes shadowPatrol {
+      0%, 100% { transform: translate(126px, 192px); }
+      46%, 50% { transform: translate(686px, 192px); }
+      96% { transform: translate(126px, 192px); }
+    }
+    @keyframes showRight {
+      0%, 47.9% { opacity: 1; }
+      48%, 99.9% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes showLeft {
+      0%, 47.9% { opacity: 0; }
+      48%, 99.9% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes wag {
+      0%, 100% { transform: rotate(-6deg); }
+      50% { transform: rotate(8deg); }
+    }
+    @keyframes strideA {
+      0%, 100% { transform: translate(6px, -4px); }
+      50% { transform: translate(-6px, 0px); }
+    }
+    @keyframes strideB {
+      0%, 100% { transform: translate(-6px, 0px); }
+      50% { transform: translate(6px, -4px); }
+    }
+    @keyframes blink {
+      0%, 88%, 100% { opacity: 0; }
+      91%, 96% { opacity: 1; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+
+    /* Sequential Paw Prints Behind Both Walk Directions */
+    @keyframes paw0 { 0%,3%,21%,89%,100%{opacity:0} 5%{opacity:.9} 13%{opacity:.35} 83%{opacity:.9} 86%{opacity:.35} }
+    @keyframes paw1 { 0%,9%,27%,81%,100%{opacity:0} 11%{opacity:.9} 19%{opacity:.35} 75%{opacity:.9} 78%{opacity:.35} }
+    @keyframes paw2 { 0%,17%,35%,73%,100%{opacity:0} 19%{opacity:.9} 27%{opacity:.35} 67%{opacity:.9} 70%{opacity:.35} }
+    @keyframes paw3 { 0%,25%,43%,65%,100%{opacity:0} 27%{opacity:.9} 35%{opacity:.35} 59%{opacity:.9} 62%{opacity:.35} }
+    @keyframes paw4 { 0%,33%,49%,57%,100%{opacity:0} 35%{opacity:.9} 43%{opacity:.35} 53%{opacity:.9} 55%{opacity:.35} }
+    @keyframes paw5 { 0%,40%,55%,100%{opacity:0} 42%{opacity:.9} 48%{opacity:.45} }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .cat-left { opacity: 0 !important; }
+      .eyelid { opacity: 0 !important; }
+    }
+  </style>
+
+  <!-- Canvas & Border -->
+  <rect x="0.5" y="0.5" width="827" height="239" rx="12" fill="url(#bgGrad)" stroke="#3B2854"/>
+
+  <!-- Twinkling Stars -->
+  <circle class="star-a" cx="72" cy="48" r="2.5" fill="#C084FC"/>
+  <circle class="star-b" cx="192" cy="172" r="2.5" fill="#A855F7"/>
+  <circle class="star-a" cx="642" cy="52" r="2.5" fill="#C084FC"/>
+  <circle class="star-b" cx="748" cy="166" r="2.5" fill="#E9D5FF"/>
+  <circle class="star-a" cx="418" cy="36" r="2" fill="#9333EA"/>
+
+  <!-- Purple Horizon Floor -->
+  <rect x="32" y="193" width="764" height="1" fill="#9333EA" opacity="0.35"/>
+  <rect x="32" y="194" width="764" height="2" fill="#3B2854"/>
+
+  <!-- Moving Ambient Purple Aura -->
+  <circle class="aura" cx="0" cy="0" r="110" fill="url(#auraGrad)"/>
+
+  <!-- Paw Print Trail -->
+  <use href="#paw-print" class="p0" x="110" y="187"/>
+  <use href="#paw-print" class="p1" x="210" y="187"/>
+  <use href="#paw-print" class="p2" x="310" y="187"/>
+  <use href="#paw-print" class="p3" x="410" y="187"/>
+  <use href="#paw-print" class="p4" x="510" y="187"/>
+  <use href="#paw-print" class="p5" x="610" y="187"/>
+
+  <!-- Ground Shadow -->
+  <ellipse class="shadow" cx="0" cy="0" rx="62" ry="6" fill="#05020A" opacity="0.65"/>
+
+  <!-- Walking Purple Pixel Cat -->
+  <g class="walker">
+    <use href="#cat-sprite" class="cat-right"/>
+    <g class="cat-left">
+      <use href="#cat-sprite" transform="translate(180, 0) scale(-1, 1)"/>
+    </g>
+  </g>
+</svg>

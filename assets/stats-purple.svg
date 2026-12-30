@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 140" width="100%" role="img" aria-label="ImronJazuli GitHub Stats">
+  <style>
+    :root {
+      --bg: #13101E;
+      --border: #3B2854;
+      --title: #C084FC;
+      --label: #A799C4;
+      --value: #E9D5FF;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FAF5FF;
+        --border: #D8B4FE;
+        --title: #7E22CE;
+        --label: #6B21A8;
+        --value: #3B0764;
+      }
+    }
+    .card { fill: var(--bg); stroke: var(--border); stroke-width: 1.2; rx: 12px; }
+    .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 700; font-size: 14px; fill: var(--title); }
+    .l { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: var(--label); }
+    .v { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 700; font-size: 12px; fill: var(--value); text-anchor: end; }
+  </style>
+  <rect class="card" x="1" y="1" width="378" height="138" rx="12"/>
+  <text class="t" x="20" y="30">ImronJazuli's GitHub Stats</text>
+  <text class="l" x="20" y="58">Total Contributions (1y):</text>
+  <text class="v" x="360" y="58">64+</text>
+  <text class="l" x="20" y="84">Public Repositories:</text>
+  <text class="v" x="360" y="84">10 shipped</text>
+  <text class="l" x="20" y="110">Primary Stack:</text>
+  <text class="v" x="360" y="110">Laravel · TS · Python</text>
+</svg>

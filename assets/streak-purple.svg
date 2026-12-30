@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 140" width="100%" role="img" aria-label="ImronJazuli Contribution Streak">
+  <style>
+    :root {
+      --bg: #13101E;
+      --border: #3B2854;
+      --num: #F5F3FF;
+      --sub: #A799C4;
+      --muted: #7C6D99;
+      --ring-bg: #3B0764;
+      --ring: #A855F7;
+      --accent: #E9D5FF;
+      --tag: #C084FC;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FAF5FF;
+        --border: #D8B4FE;
+        --num: #3B0764;
+        --sub: #6B21A8;
+        --muted: #7E22CE;
+        --ring-bg: #E9D5FF;
+        --ring: #9333EA;
+        --accent: #581C87;
+        --tag: #7E22CE;
+      }
+    }
+    .card { fill: var(--bg); stroke: var(--border); stroke-width: 1.2; rx: 12px; }
+    .big { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 800; font-size: 22px; fill: var(--num); text-anchor: middle; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; fill: var(--sub); text-anchor: middle; }
+    .mut { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 9.5px; fill: var(--muted); text-anchor: middle; }
+    .ringNum { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 800; font-size: 21px; fill: var(--accent); text-anchor: middle; }
+    .ringTag { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 700; font-size: 9px; fill: var(--tag); text-anchor: middle; }
+  </style>
+  <rect class="card" x="1" y="1" width="394" height="138" rx="12"/>
+  <line x1="132" y1="26" x2="132" y2="114" stroke="var(--border)" stroke-width="1"/>
+  <line x1="264" y1="26" x2="264" y2="114" stroke="var(--border)" stroke-width="1"/>
+
+  <!-- Left: Total Contributions -->
+  <text class="big" x="66" y="62">64+</text>
+  <text class="sub" x="66" y="84">Total Commits</text>
+  <text class="mut" x="66" y="101">Nov 2024 – Present</text>
+
+  <!-- Center: Glowing Purple Ring -->
+  <circle cx="198" cy="70" r="37" fill="none" stroke="var(--ring-bg)" stroke-width="5"/>
+  <circle cx="198" cy="70" r="37" fill="none" stroke="var(--ring)" stroke-width="4" stroke-dasharray="196 40" stroke-linecap="round"/>
+  <text class="ringNum" x="198" y="68">27</text>
+  <text class="ringTag" x="198" y="84">PEAK MO</text>
+
+  <!-- Right: Active Repos -->
+  <text class="big" x="330" y="62">10</text>
+  <text class="sub" x="330" y="84">Public Repos</text>
+  <text class="mut" x="330" y="101">4 Core Domains</text>
+</svg>
