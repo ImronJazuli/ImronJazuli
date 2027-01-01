@@ -14,7 +14,7 @@
   <line x1="264" y1="26" x2="264" y2="114" stroke="var(--border)" stroke-width="1"/>
   <text class="big" x="66" y="62">45</text>
   <text class="sub" x="66" y="84">1Y Contributions</text>
-  <text class="mut" x="66" y="101">Updated Dec 2026</text>
+  <text class="mut" x="66" y="101">Updated Jan 2027</text>
   <circle cx="198" cy="70" r="37" fill="none" stroke="var(--ring-bg)" stroke-width="5"/>
   <circle cx="198" cy="70" r="37" fill="none" stroke="var(--ring)" stroke-width="4" stroke-dasharray="196 40" stroke-linecap="round"/>
   <text class="ringNum" x="198" y="68">2</text>
