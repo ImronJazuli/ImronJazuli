@@ -2,7 +2,7 @@
   <img src="./assets/hero-walking-cat.svg" width="100%" alt="Walking Purple Pixel Cat Banner" />
 </p>
 
-<h2 align="center">Hi 👋, Imma Imron</h2>
+<h2 align="center">Hi 👋, Im Imron</h2>
 <p align="center"><b>Full-Stack Web, AI &amp; IoT Developer</b></p>
 <p align="center"><code>&gt; Pixel &amp; System Architecture</code></p>
 
