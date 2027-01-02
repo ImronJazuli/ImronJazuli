@@ -12,7 +12,7 @@
   <rect class="card" x="1" y="1" width="394" height="138" rx="12"/>
   <line x1="132" y1="26" x2="132" y2="114" stroke="var(--border)" stroke-width="1"/>
   <line x1="264" y1="26" x2="264" y2="114" stroke="var(--border)" stroke-width="1"/>
-  <text class="big" x="66" y="62">69</text>
+  <text class="big" x="66" y="62">94</text>
   <text class="sub" x="66" y="84">1Y Contributions</text>
   <text class="mut" x="66" y="101">Updated Jan 2027</text>
   <circle cx="198" cy="70" r="37" fill="none" stroke="var(--ring-bg)" stroke-width="5"/>
